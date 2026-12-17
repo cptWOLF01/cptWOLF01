@@ -1,181 +1,49 @@
-# 👋 Hi, I'm Himanshu Mahire
+<!--
+  Profile README for github.com/cptWOLF01  (repo: cptWOLF01/cptWOLF01)
 
-### 🎓 Computer Engineering Student | Software Developer | AI/ML Enthusiast
+  ⚠ README.md is GENERATED from README.tpl.md by scripts/generate.js on every workflow run.
+    Edit README.tpl.md, not README.md. {{ V }} = cache-buster so GitHub always shows fresh images,
+    {{ PROJECTS }} = the featured project cards in a freshly shuffled order, each linked to its repo,
+    {{ LANGUAGES }} = language stack, one hoverable/clickable piece per language.
 
-I'm a Computer Engineering student passionate about **software development, artificial intelligence, and building practical solutions to real-world problems**. I enjoy exploring new technologies, solving coding challenges, and turning ideas into useful applications.
+  Every image below is generated from LIVE GitHub data by .github/workflows/profile-widgets.yml
+  (every 30 min + on every push) and published to the "output" branch. Nothing is hard-coded:
+    hero.svg                 sky follows the time of day in IST + random animated ASCII portrait
+    stats.svg                contributions, commits, streaks, repos, PRs, stars, followers, 12-week activity
+    contribution-shooter.svg your real contribution calendar — an interceptor locks on and clears every commit
+    language-stack.svg       languages measured from the code in your repos
+    projects.svg + project-N featured repos (live description / stars / last push), reshuffled each run, each card links to its repo
+    connect*.svg             contact header + one clickable tile per channel (email / portfolio / LinkedIn)
 
-- 🔭 Working on **AI-powered applications, road safety, and healthcare solutions**
-- 🌱 Currently strengthening **Java, Data Structures & Algorithms, Generative AI, and Agentic AI**
-- 💻 Interested in **Software Engineering, Backend Development, Full-Stack Development, and App Development**
-- 🧠 Focused on problem-solving, clean code, and continuous improvement
-- 🎯 Aspiring to build scalable, intelligent, and user-focused software
+  Optional, after deploying this repo to Vercel (exact time + reshuffle on EVERY refresh):
+    hero.svg     → https://YOUR-VERCEL-APP.vercel.app/api/hero
+    projects.svg → https://YOUR-VERCEL-APP.vercel.app/api/projects
+-->
 
----
+<p align="center">
+  <img src="widgets/hero.svg" width="100%" alt="Himanshu Mahire — Full-Stack and App Developer. I'm Himanshu, a Computer Engineering student in Pune. I build web and mobile apps with React, Node &amp; Flutter." />
+</p>
 
-## 👨‍💻 About Me
+<p align="center">
+  <img src="widgets/stats.svg" width="100%" alt="Profile signal: live contributions, commits, streak, repositories and 12-week activity" />
+</p>
 
-- 🎓 Pursuing a **B.E. in Computer Engineering** at Keystone College of Engineering, affiliated with SPPU, Pune.
-- 💼 Gained software development experience through an internship in the frontend department, working with **Flutter and Dart**.
-- 🤖 Worked as an **AI Code Evaluator** on the Outlier AI freelance platform, evaluating code submissions and providing feedback.
-- 🛠️ Interested in combining software engineering with AI to develop practical applications.
-- 👥 Served as **Secretary of the Computer Department Students' Association**, developing leadership, teamwork, and organizational skills.
-- 🏆 Participated in hackathons and explored ideas through project development.
+<p align="center">
+  <img src="widgets/contribution-shooter.svg" width="100%" alt="Contribution activity: an interceptor locks onto and clears every day with contributions from the last year" />
+</p>
 
----
+<!-- Language stack: header + one piece per language (hover = details, click = repos in that language). Keep rows on ONE line. -->
+<p align="center">
+<img src="widgets/language-stack.svg" width="99%" align="top" alt="Language stack measured from the code in my repositories" title="Language stack — measured from the bytes of code in my repos, updated every 30 minutes" /><br><a href="https://github.com/cptWOLF01?tab=repositories&amp;language=python" title="Python — 82% of my code · 4.8 MB across 6 repos · click to see them"><img src="widgets/lang-1.svg" width="49.5%" align="top" alt="Python 82%" title="Python — 82% of my code · 4.8 MB across 6 repos · click to see them" /></a><a href="https://github.com/cptWOLF01?tab=repositories&amp;language=javascript" title="JavaScript — 11% of my code · 654 KB across 3 repos · click to see them"><img src="widgets/lang-2.svg" width="49.5%" align="top" alt="JavaScript 11%" title="JavaScript — 11% of my code · 654 KB across 3 repos · click to see them" /></a><br><a href="https://github.com/cptWOLF01?tab=repositories&amp;language=css" title="CSS — 4.8% of my code · 281 KB across 3 repos · click to see them"><img src="widgets/lang-3.svg" width="49.5%" align="top" alt="CSS 4.8%" title="CSS — 4.8% of my code · 281 KB across 3 repos · click to see them" /></a><a href="https://github.com/cptWOLF01?tab=repositories&amp;language=java" title="Java — 0.9% of my code · 51 KB across 1 repo · click to see them"><img src="widgets/lang-4.svg" width="49.5%" align="top" alt="Java 0.9%" title="Java — 0.9% of my code · 51 KB across 1 repo · click to see them" /></a><br><a href="https://github.com/cptWOLF01?tab=repositories&amp;language=powershell" title="PowerShell — 0.5% of my code · 27 KB across 1 repo · click to see them"><img src="widgets/lang-5.svg" width="49.5%" align="top" alt="PowerShell 0.5%" title="PowerShell — 0.5% of my code · 27 KB across 1 repo · click to see them" /></a><a href="https://github.com/cptWOLF01?tab=repositories&amp;language=jupyter%20notebook" title="Jupyter Notebook — 0.2% of my code · 11 KB across 1 repo · click to see them"><img src="widgets/lang-6.svg" width="49.5%" align="top" alt="Jupyter Notebook 0.2%" title="Jupyter Notebook — 0.2% of my code · 11 KB across 1 repo · click to see them" /></a>
+</p>
 
-## 🛠️ Tech Stack
+<!-- Featured projects: header + one linked card per image, reshuffled on every run. Keep each row on ONE line. -->
+<p align="center">
+<a href="https://github.com/cptWOLF01?tab=repositories"><img src="widgets/projects.svg" width="99%" align="top" alt="Featured projects" /></a><br><a href="https://github.com/cptWOLF01/Pothole-Detection-Dash-Cam" title="Pothole-Detection-Dash-Cam — My final-year project explores how dashcam footage and GPS can identify potholes and map road conditions. · Python · click to open the repo"><img src="widgets/project-1.svg" width="49.5%" align="top" alt="Pothole-Detection-Dash-Cam — My final-year project explores how dashcam footage and GPS can identify potholes and map road conditions." title="Pothole-Detection-Dash-Cam — My final-year project explores how dashcam footage and GPS can identify potholes and map road conditions. · Python · click to open the repo" /></a><a href="https://github.com/cptWOLF01/Retro-arcade-potfoio" title="Retro-arcade-potfoio — My interactive portfolio turns projects, skills and milestones into levels in a retro pixel arcade. · JavaScript · click to open the repo"><img src="widgets/project-2.svg" width="49.5%" align="top" alt="Retro-arcade-potfoio — My interactive portfolio turns projects, skills and milestones into levels in a retro pixel arcade." title="Retro-arcade-potfoio — My interactive portfolio turns projects, skills and milestones into levels in a retro pixel arcade. · JavaScript · click to open the repo" /></a><br><a href="https://github.com/cptWOLF01/TheronAI" title="TheronAI — A healthcare portal with a conversational assistant and an interactive symptom checker. · Python · click to open the repo"><img src="widgets/project-3.svg" width="49.5%" align="top" alt="TheronAI — A healthcare portal with a conversational assistant and an interactive symptom checker." title="TheronAI — A healthcare portal with a conversational assistant and an interactive symptom checker. · Python · click to open the repo" /></a><a href="https://github.com/cptWOLF01/ticket-system" title="ticket-system — Organizers publish events and generate seat layouts. I am building temporary seat holds for checkout. · JavaScript · click to open the repo"><img src="widgets/project-4.svg" width="49.5%" align="top" alt="ticket-system — Organizers publish events and generate seat layouts. I am building temporary seat holds for checkout." title="ticket-system — Organizers publish events and generate seat layouts. I am building temporary seat holds for checkout. · JavaScript · click to open the repo" /></a>
+</p>
 
-### Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Web, App & Backend Development
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
-
-### Databases & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### AI, Machine Learning & Emerging Technologies
-
-- 🤖 Artificial Intelligence and Machine Learning
-- 🧠 Generative AI and Agentic AI
-- 👁️ Computer Vision and Object Detection
-- 🗣️ AI Chatbots and Intelligent Assistants
-- 📊 Data Analysis and Predictive Modeling
-
----
-
-## 🚀 Featured Projects
-
-### 🛣️ AI-Based Smart Pothole Detection and Road Health Monitoring System
-
-Developing a road-safety solution focused on identifying potholes and helping users make better travel decisions.
-
-- 🚧 Focuses on pothole detection and road condition monitoring.
-- 📍 Explores road quality assessment and location-based alerts.
-- 🗺️ Aims to support safer route selection and improve road awareness.
-- 🧪 Includes simulation-based detection and evaluation.
-
-**Technologies:** Python, Computer Vision, YOLO, OpenCV
-
-### 🏥 Theron AI — Healthcare Portal
-
-An AI-powered healthcare portal designed to help users access health information through an interactive interface.
-
-- 💬 AI chatbot for healthcare-related queries.
-- 🩺 Symptom checker to help users explore possible health concerns.
-- 💡 Health suggestions and a user-friendly portal experience.
-
-**Technologies:** React, REST APIs, AI Chatbot
-
-### 🚗 ML-Based Vehicle Price Prediction System
-
-A machine learning project focused on estimating vehicle prices using relevant vehicle features.
-
-- 📊 Uses vehicle data to explore pricing patterns.
-- 🤖 Applies predictive modeling to estimate vehicle prices.
-- 📈 Focuses on understanding data preprocessing and model evaluation.
-
-**Technologies:** Python, Machine Learning, Pandas, NumPy, Scikit-learn
-
-### ₿ Bitcoin Intelligence Terminal
-
-A personal research project exploring cryptocurrency market analysis and data-driven insights.
-
-- 📈 Technical analysis and market indicators.
-- 📚 Research into order books and order flow.
-- 📰 Exploration of market news, sentiment, and on-chain data.
-- 🧪 Designed for research and paper-trading analysis rather than autonomous trading.
-
-**Technologies:** Python, SQL, TimescaleDB, Redis
-
----
-
-## 💼 Experience
-
-### Software Developer Intern — AI Solutions & Technology
-
-**Frontend Development**
-
-- Developed and worked on mobile application interfaces using **Flutter and Dart**.
-- Worked with API integration, API testing, and frontend-backend communication.
-- Gained exposure to a microfinance application covering individual loans, group loans, pigmy agents, and daily expenses.
-- Worked in a development environment involving backend services built with **Java, Spring Boot, and PostgreSQL**.
-
-### AI Code Evaluator — Outlier AI
-
-**Freelance**
-
-- Evaluated code submissions for correctness and quality.
-- Reviewed programming solutions and identified potential issues.
-- Provided structured feedback to help improve code quality.
-
----
-
-## 📚 Currently Learning
-
-- ☕ **Java:** OOP, collections, exception handling, and interview-oriented programming.
-- 🧩 **Data Structures & Algorithms:** Arrays, strings, trees, recursion, graphs, and dynamic programming.
-- 🌐 **Backend Development:** REST APIs, Spring Boot, databases, and application architecture.
-- 🤖 **AI/ML:** Machine learning fundamentals, computer vision, and model evaluation.
-- 🧠 **Generative AI & Agentic AI:** Exploring AI-powered applications and intelligent workflows.
-- 🏗️ **Software Engineering:** Writing maintainable code, testing, debugging, and building practical projects.
-
----
-
-## 🏆 Leadership & Activities
-
-- 👥 **Secretary — Computer Department Students' Association, Keystone College of Engineering**
-- 💡 Participated in hackathons and collaborative project development.
-- 🤝 Interested in teamwork, creative problem-solving, and taking ownership of tasks.
-- 🎮 Previously participated in competitive Valorant esports.
-- ⚽ Interested in football and volleyball.
-
----
-
-## 🎯 Career Goals
-
-I'm working toward becoming a strong software engineer with the ability to build reliable applications and integrate AI into real-world products.
-
-My current priorities are:
-
-- Strengthening DSA and coding interview skills.
-- Building a portfolio of practical, well-documented projects.
-- Improving my software development and backend engineering skills.
-- Exploring AI/ML, Generative AI, and Agentic AI.
-- Contributing to collaborative development projects.
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-mahire-376995363/)
-
-<!-- Add your LinkedIn and email links here when ready. -->
-
----
-
-### 💡 Developer Mindset
-
-> "Great software starts with curiosity, grows through consistent learning, and improves through building."
-
-⭐ Thanks for visiting my profile!
-
-**Always Learning · Always Building · Always Improving**
+<!-- Contact panel: one frame cut into 4 images so each channel is a real link. Keep it on ONE line (no spaces) so the pieces join seamlessly. -->
+<p align="center">
+<img src="widgets/connect.svg" width="99%" align="top" alt="Let's talk about the next build" /><br><a href="https://github.com/cptWOLF01?tab=repositories" title="GitHub @cptWOLF01 — browse my repositories"><img title="GitHub @cptWOLF01 — browse my repositories" src="widgets/connect-email.svg" width="33%" align="top" alt="GitHub: @cptWOLF01" /></a><a href="https://himanshu-mahire-arcade.vercel.app/" title="Portfolio — himanshu-mahire-arcade.vercel.app · click to open"><img title="Portfolio — himanshu-mahire-arcade.vercel.app · click to open" src="widgets/connect-portfolio.svg" width="33%" align="top" alt="Portfolio: himanshu-mahire-arcade.vercel.app" /></a><a href="https://www.linkedin.com/in/himanshu-mahire-376995363" title="LinkedIn — in/himanshu-mahire-376995363 · click to connect"><img title="LinkedIn — in/himanshu-mahire-376995363 · click to connect" src="widgets/connect-linkedin.svg" width="33%" align="top" alt="LinkedIn: in/himanshu-mahire-376995363" /></a>
+</p>
+<!-- Profile widgets adapted from https://github.com/RISHAB-999/RISHAB-999 -->
