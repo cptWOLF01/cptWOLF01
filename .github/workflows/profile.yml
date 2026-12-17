@@ -1,0 +1,74 @@
+name: Profile widgets
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12,42 * * * *'
+  push:
+    branches: [main]
+    paths: ['personalize.mjs', '*.webp', '*.png', '*.jpg', '*.jpeg', '.github/workflows/profile.yml']
+permissions:
+  contents: read
+concurrency: profile-widgets
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: RISHAB-999/RISHAB-999
+          ref: 16e42db778d857b5f93e06cccae719b2e135c74b
+          path: engine
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          command -v convert || (sudo apt-get update && sudo apt-get install -y imagemagick)
+          if ! find . -maxdepth 1 -type f -iregex '.*\.\(png\|webp\|jpe?g\)' | grep -q .; then
+            convert -size 560x748 gradient:'#151416-#47341e' -font DejaVu-Sans-Bold -fill '#efcb87' -gravity center -pointsize 150 -annotate 0 HM initials.png
+          fi
+          node personalize.mjs
+      - run: |
+          cd engine
+          node scripts/generate.js
+          mkdir -p ../rendered/widgets
+          sed -E 's@https://raw.githubusercontent.com/cptWOLF01/cptWOLF01/output/v/[a-z0-9]+/@widgets/@g' README.md > ../rendered/README.md
+          cp dist/*.svg ../rendered/widgets/
+          cd ../rendered
+          grep -q 'Himanshu Mahire' widgets/hero.svg
+          grep -q 'data:image/jpeg' widgets/hero.svg
+          grep -q 'ticket-system' README.md
+          if grep -iE 'rishabn090|rishabnegi30|RISHAB-999/output' README.md; then exit 1; fi
+          echo '<!-- Profile widgets adapted from https://github.com/RISHAB-999/RISHAB-999 -->' >> README.md
+        env:
+          GH_USER: cptWOLF01
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profile
+          path: rendered/
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: profile
+          path: stage
+      - run: |
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          cp stage/README.md README.md
+          mkdir -p widgets
+          cp stage/widgets/*.svg widgets/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md widgets/
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh Himanshu profile widgets'
+          git push
