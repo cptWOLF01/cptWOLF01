@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="252" viewBox="0 0 495 252" role="img" aria-label="Pothole-Detection-Dash-Cam: My final-year project explores how dashcam footage and GPS can identify potholes and map road conditions.">
-  <title>Pothole-Detection-Dash-Cam — open on GitHub</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="252" viewBox="0 0 495 252" role="img" aria-label="Retro-arcade-potfoio: My interactive portfolio turns projects, skills and milestones into levels in a retro pixel arcade.">
+  <title>Retro-arcade-potfoio — open on GitHub</title>
   <defs>
     <clipPath id="pclip"><rect width="990" height="578" rx="18"/></clipPath>
     <pattern id="pgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
@@ -42,16 +42,16 @@
   </g>
   
   <rect x="36" y="10" width="449" height="206" rx="12" fill="#131317" fill-opacity=".9" stroke="#2A2620"/>
-  <rect x="36" y="10" width="3" height="206" rx="1.5" fill="#B0835A"/>
+  <rect x="36" y="10" width="3" height="206" rx="1.5" fill="#EBC16B"/>
   <path class="cb" d="M41 23V15H49 M472 15H480V23 M480 203V211H472 M49 211H41V203"/>
   <text x="58" y="40" class="code">REPO // 03</text>
-  <circle cx="375" cy="36" r="4" fill="#B0835A"/>
-  <text x="385" y="40" class="code2">PYTHON</text>
-  <text x="58" y="72" class="ptitle">Pothole-Detection-Dash-Cam</text>
-  <text x="58" y="102" class="desc"><tspan x="58" dy="0">My final-year project explores how dashcam footage and GPS can</tspan><tspan x="58" dy="20">identify potholes and map road conditions.</tspan></text>
-  <text x="58" y="172" class="stack">Python · YOLO · OpenCV</text>
+  <circle cx="375" cy="36" r="4" fill="#EBC16B"/>
+  <text x="385" y="40" class="code2">JAVASCRIPT</text>
+  <text x="58" y="72" class="ptitle">Retro-arcade-potfoio</text>
+  <text x="58" y="102" class="desc"><tspan x="58" dy="0">My interactive portfolio turns projects, skills and milestones</tspan><tspan x="58" dy="20">into levels in a retro pixel arcade.</tspan></text>
+  <text x="58" y="172" class="stack">React · Vite · Three.js</text>
   <line x1="58" y1="184" x2="463" y2="184" stroke="#2A2620" stroke-dasharray="2 4"/>
-  <text x="58" y="203" class="meta">★ 0   FORKS 0   PUSHED 2MO AGO</text>
+  <text x="58" y="203" class="meta">★ 0   FORKS 0   PUSHED TODAY</text>
   <text x="451" y="203" text-anchor="end" class="link">OPEN REPO</text>
   <g class="ar"><path d="M458 195 l7 4 l-7 4" fill="none" stroke="#EBC16B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>
