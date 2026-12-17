@@ -36,7 +36,6 @@ jobs:
           node scripts/generate.js
           mkdir -p ../rendered/widgets
           sed -E 's@https://raw.githubusercontent.com/cptWOLF01/cptWOLF01/output/v/[a-z0-9]+/@widgets/@g' README.md > ../rendered/README.md
-          sed -i -E "s@(widgets/[a-zA-Z0-9_-]+[.]svg)@\1?v=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT@g" ../rendered/README.md
           cp dist/*.svg ../rendered/widgets/
           cd ../rendered
           grep -q 'Himanshu Mahire' widgets/hero.svg
@@ -69,7 +68,11 @@ jobs:
           cp stage/widgets/*.svg widgets/
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md widgets/
-          git diff --cached --quiet && exit 0
-          git commit -m 'Refresh Himanshu profile widgets'
+          git add widgets/
+          git diff --cached --quiet || git commit -m "Refresh profile artwork"
+          version=$(git rev-parse HEAD)
+          sed -i "s@src=\"widgets/@src=\"https://raw.githubusercontent.com/cptWOLF01/cptWOLF01/$version/widgets/@g" README.md
+          grep -q "$version/widgets/hero.svg" README.md
+          git add README.md
+          git diff --cached --quiet || git commit -m "Link profile to rendered artwork"
           git push
