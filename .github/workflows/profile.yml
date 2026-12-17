@@ -36,6 +36,7 @@ jobs:
           node scripts/generate.js
           mkdir -p ../rendered/widgets
           sed -E 's@https://raw.githubusercontent.com/cptWOLF01/cptWOLF01/output/v/[a-z0-9]+/@widgets/@g' README.md > ../rendered/README.md
+          sed -i -E "s@(widgets/[a-zA-Z0-9_-]+[.]svg)@\1?v=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT@g" ../rendered/README.md
           cp dist/*.svg ../rendered/widgets/
           cd ../rendered
           grep -q 'Himanshu Mahire' widgets/hero.svg
