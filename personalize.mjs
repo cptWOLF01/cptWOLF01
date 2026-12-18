@@ -15,6 +15,11 @@ const rename=s=>s.replaceAll('RISHAB-999','cptWOLF01').replaceAll('Rishab Negi',
 for(const f of fs.readdirSync('lib').filter(x=>x.endsWith('.js')))edit('lib/'+f,rename)
 edit('lib/connect.js',s=>s.replace("value: 'himanshu-mahire-arcade.vercel.app'","value: 'Arcade portfolio'").replace("value: 'in/himanshu-mahire-376995363'","value: 'Himanshu Mahire'"))
 edit('README.tpl.md',rename)
+// Keep the custom static toolbox when the upstream README is generated.
+edit('README.tpl.md', s => {
+  if (!s.includes('{{LANGUAGES}}')) throw Error('Missing language stack placeholder');
+  return s.replace('{{LANGUAGES}}', "<p align=\"center\">\n  <img src=\"widgets/toolbox.svg\" width=\"100%\" alt=\"Technical Arsenal — 28 technology logos\" />\n</p>\n\n{{LANGUAGES}}");
+})
 fs.renameSync('portraits','unused-portraits')
 fs.mkdirSync('portraits')
 fs.writeFileSync('portraits/portrait-1.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 374"><defs><pattern id="hmlines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#080709" opacity=".56"/></pattern></defs><rect width="280" height="374" fill="#09090B" rx="12"/><image x="6" y="24" width="268" height="344" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,${bytes.toString('base64')}"/><rect x="6" y="24" width="268" height="344" fill="url(#hmlines)"/><path stroke="#ffdc89" opacity=".32" d="M6 24H274"><animateTransform attributeName="transform" type="translate" values="0 0;0 342;0 0" dur="12s" repeatCount="indefinite"/></path><text x="12" y="16" fill="#ebc16b" font-family="monospace" font-size="9">portrait_01   /   cptWOLF01</text></svg>`)

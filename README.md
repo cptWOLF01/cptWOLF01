@@ -32,10 +32,8 @@
   <img src="https://raw.githubusercontent.com/cptWOLF01/cptWOLF01/34503c14bb094ef136146542cdc5313b2a8bfd6a/widgets/contribution-shooter.svg" width="100%" alt="Contribution activity: an interceptor locks onto and clears every day with contributions from the last year" />
 </p>
 
-## $ ls ~/toolbox
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,dart,html,css,react,vite,tailwind,flutter,nodejs,express,spring,postgres,mongodb,mysql,redis,prisma,docker,aws,git,github,opencv,sklearn,postman,vscode,linux&theme=dark&perline=10" alt="My Tech Stack" />
+  <img src="widgets/toolbox.svg" width="100%" alt="Technical Arsenal — 28 technology logos" />
 </p>
 
 <!-- Language stack: header + one piece per language (hover = details, click = repos in that language). Keep rows on ONE line. -->
