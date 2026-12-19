@@ -51,7 +51,7 @@
   <text x="32" y="102" class="desc"><tspan x="32" dy="0">Organizers publish events and generate seat layouts. I am</tspan><tspan x="32" dy="20">building temporary seat holds for checkout.</tspan></text>
   <text x="32" y="172" class="stack">React · Express · PostgreSQL</text>
   <line x1="32" y1="184" x2="437" y2="184" stroke="#2A2620" stroke-dasharray="2 4"/>
-  <text x="32" y="203" class="meta">★ 0   FORKS 0   PUSHED 2D AGO</text>
+  <text x="32" y="203" class="meta">★ 0   FORKS 0   PUSHED 3D AGO</text>
   <text x="425" y="203" text-anchor="end" class="link">OPEN REPO</text>
   <g class="ar"><path d="M432 195 l7 4 l-7 4" fill="none" stroke="#EBC16B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>
