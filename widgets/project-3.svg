@@ -51,7 +51,7 @@
   <text x="58" y="102" class="desc"><tspan x="58" dy="0">My interactive portfolio turns projects, skills and milestones</tspan><tspan x="58" dy="20">into levels in a retro pixel arcade.</tspan></text>
   <text x="58" y="172" class="stack">React · Vite · Three.js</text>
   <line x1="58" y1="184" x2="463" y2="184" stroke="#2A2620" stroke-dasharray="2 4"/>
-  <text x="58" y="203" class="meta">★ 0   FORKS 0   PUSHED 7D AGO</text>
+  <text x="58" y="203" class="meta">★ 0   FORKS 0   PUSHED 8D AGO</text>
   <text x="451" y="203" text-anchor="end" class="link">OPEN REPO</text>
   <g class="ar"><path d="M458 195 l7 4 l-7 4" fill="none" stroke="#EBC16B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>
