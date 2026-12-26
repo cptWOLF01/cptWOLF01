@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="252" viewBox="0 0 495 252" role="img" aria-label="TheronAI: A healthcare portal with a conversational assistant and an interactive symptom checker.">
-  <title>TheronAI — open on GitHub</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="252" viewBox="0 0 495 252" role="img" aria-label="Pothole-Detection-Dash-Cam: My final-year project explores how dashcam footage and GPS can identify potholes and map road conditions.">
+  <title>Pothole-Detection-Dash-Cam — open on GitHub</title>
   <defs>
     <clipPath id="pclip"><rect width="990" height="578" rx="18"/></clipPath>
     <pattern id="pgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
@@ -47,11 +47,11 @@
   <text x="32" y="40" class="code">REPO // 04</text>
   <circle cx="349" cy="36" r="4" fill="#B0835A"/>
   <text x="359" y="40" class="code2">PYTHON</text>
-  <text x="32" y="72" class="ptitle">TheronAI</text>
-  <text x="32" y="102" class="desc"><tspan x="32" dy="0">A healthcare portal with a conversational assistant and an</tspan><tspan x="32" dy="20">interactive symptom checker.</tspan></text>
-  <text x="32" y="172" class="stack">React · Python · REST APIs</text>
+  <text x="32" y="72" class="ptitle">Pothole-Detection-Dash-Cam</text>
+  <text x="32" y="102" class="desc"><tspan x="32" dy="0">My final-year project explores how dashcam footage and GPS can</tspan><tspan x="32" dy="20">identify potholes and map road conditions.</tspan></text>
+  <text x="32" y="172" class="stack">Python · YOLO · OpenCV</text>
   <line x1="32" y1="184" x2="437" y2="184" stroke="#2A2620" stroke-dasharray="2 4"/>
-  <text x="32" y="203" class="meta">★ 0   FORKS 0   PUSHED 6D AGO</text>
+  <text x="32" y="203" class="meta">★ 0   FORKS 0   PUSHED 3MO AGO</text>
   <text x="425" y="203" text-anchor="end" class="link">OPEN REPO</text>
   <g class="ar"><path d="M432 195 l7 4 l-7 4" fill="none" stroke="#EBC16B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>
